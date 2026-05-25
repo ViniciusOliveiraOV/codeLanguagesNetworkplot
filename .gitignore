@@ -1,0 +1,24 @@
+# Generated analysis outputs
+output/*.png
+output/*.csv
+output/*.pdf
+Rplots.pdf
+Rplots.ps
+
+# R session and project-local state
+*.Rhistory
+*.RData
+*.Ruserdata
+*.Rproj.user/
+
+# Local environment files that may contain credentials or machine-specific paths
+.Renviron
+.Rprofile
+.env
+.env.*
+.httr-oauth
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db

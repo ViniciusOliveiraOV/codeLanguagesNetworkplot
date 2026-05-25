@@ -1,0 +1,30 @@
+name,family,paradigm,typing,execution,created,primary_context
+C,Systems,Procedural,Static weak,Compiled,1972,Systems programming
+C++,Systems,Multi-paradigm,Static,Compiled,1985,Systems and games
+C#,DotNET,Object-oriented,Static,Compiled JIT,2000,Enterprise apps
+Java,JVM,Object-oriented,Static,JVM,1995,Enterprise backend
+Kotlin,JVM,Multi-paradigm,Static,JVM native JS,2011,Android and backend
+Scala,JVM,Object-functional,Static,JVM,2004,Data engineering
+F#,DotNET,Functional-first,Static,DotNET,2005,Functional DotNET
+Swift,Apple,Multi-paradigm,Static,Compiled,2014,iOS and macOS
+Objective-C,Apple,Object-oriented,Dynamic static,Compiled,1984,Apple legacy
+JavaScript,Web,Multi-paradigm,Dynamic,Interpreted JIT,1995,Web front end
+TypeScript,Web,Multi-paradigm,Static gradual,Transpiled,2012,Large web apps
+Python,General purpose,Multi-paradigm,Dynamic,Interpreted,1991,Automation and data
+R,Data,Functional vectorized,Dynamic,Interpreted,1993,Statistics
+Julia,Scientific,Multiple dispatch,Dynamic,JIT,2012,Scientific computing
+MATLAB,Scientific,Matrix-oriented,Dynamic,Interpreted,1984,Engineering computing
+SQL,Data,Declarative,Schema typed,Query engine,1974,Databases
+Go,Cloud systems,Procedural concurrent,Static,Compiled,2009,Cloud services
+Rust,Systems,Multi-paradigm,Static,Compiled,2015,Memory-safe systems
+PHP,Web,Object-oriented scripting,Dynamic,Interpreted JIT,1995,Web backend
+Ruby,Web scripting,Object-oriented,Dynamic,Interpreted,1995,Web apps
+Perl,Scripting,Multi-paradigm,Dynamic,Interpreted,1987,Text processing
+Bash,Shell,Command language,Dynamic,Interpreted,1989,Unix automation
+PowerShell,Shell,Object shell,Dynamic,Interpreted,2006,Windows automation
+Haskell,Functional,Functional,Static,Compiled,1990,Functional programming
+Erlang,Concurrent,Functional,Dynamic,BEAM VM,1986,Telecom concurrency
+Elixir,Concurrent,Functional,Dynamic,BEAM VM,2012,Realtime backend
+Dart,Mobile web,Object-oriented,Static gradual,Compiled JIT,2011,Flutter apps
+Lua,Embedded scripting,Lightweight scripting,Dynamic,Interpreted JIT,1993,Embedded scripting
+D,Systems,Multi-paradigm,Static,Compiled,2001,Systems programming

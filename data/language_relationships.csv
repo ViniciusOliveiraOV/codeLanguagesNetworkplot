@@ -1,0 +1,61 @@
+source,target,weight,relationship,reason
+C,C++,5,influence,C++ grew from C and preserves close native-system overlap
+C,Objective-C,5,influence,Objective-C extends C with object-oriented messaging
+C,D,4,influence,D was designed as a systems language in the C and C++ space
+C,Go,3,domain_overlap,Go keeps systems simplicity while targeting services
+C,Rust,4,domain_overlap,Rust overlaps with C in low-level systems work
+C,Python,3,interop,Python commonly calls C extensions for performance
+C,R,2,interop,R commonly uses compiled C code for performance
+C,Julia,2,interop,Julia can interoperate with C libraries
+C++,Rust,4,domain_overlap,Both are used for performance-sensitive systems
+C++,D,4,domain_overlap,Both target native systems programming
+C++,C#,2,syntax_influence,C# shares some C-family syntax with C++
+Java,C#,5,ecosystem_similarity,Both are common in enterprise object-oriented backends
+Java,Kotlin,5,interop,Kotlin was designed for strong Java and JVM interoperability
+Java,Scala,5,ecosystem_overlap,Both run on the JVM and serve backend or data use cases
+Java,Go,3,domain_overlap,Both are used for backend services
+Java,SQL,3,workflow_overlap,Java applications commonly connect to relational databases
+Kotlin,Dart,4,domain_overlap,Both are major options for mobile application development
+Kotlin,Swift,4,domain_overlap,Kotlin and Swift are common native mobile choices
+Scala,Haskell,3,paradigm_overlap,Scala borrows functional programming ideas
+Scala,Python,3,workflow_overlap,Both appear in data engineering workflows
+C#,F#,4,ecosystem_overlap,Both run in the DotNET ecosystem
+C#,PowerShell,4,ecosystem_overlap,PowerShell and C# both integrate deeply with DotNET
+C#,TypeScript,3,workflow_overlap,Both often appear in full-stack enterprise web projects
+F#,Haskell,4,paradigm_overlap,Both emphasize functional programming concepts
+Swift,Objective-C,5,interop,Swift interoperates with Objective-C in Apple codebases
+Swift,Dart,3,domain_overlap,Both are used to build mobile apps
+JavaScript,TypeScript,5,direct_extension,TypeScript extends JavaScript with static typing
+JavaScript,PHP,4,workflow_overlap,Both are common in web application stacks
+JavaScript,Ruby,3,workflow_overlap,Both became prominent through web development
+JavaScript,Python,3,workflow_overlap,Both are used in full-stack and scripting workflows
+JavaScript,Dart,4,domain_overlap,Both can target client-side application development
+TypeScript,Dart,3,domain_overlap,Both are used for structured front-end app development
+TypeScript,Python,3,workflow_overlap,Both often meet in web apps with Python backends
+Python,R,5,domain_overlap,Both are major data analysis languages
+Python,Julia,4,domain_overlap,Both are used in scientific and numerical computing
+Python,MATLAB,3,domain_overlap,Both are used for numerical analysis and prototyping
+Python,SQL,4,workflow_overlap,Python data workflows often query SQL databases
+Python,Bash,4,workflow_overlap,Both are common automation and scripting tools
+Python,PowerShell,3,workflow_overlap,Both are used for automation across environments
+Python,Lua,2,domain_overlap,Both are used as scripting languages
+R,SQL,4,workflow_overlap,R analysis workflows often consume SQL data
+R,Julia,4,domain_overlap,Both serve numerical and scientific analysis
+R,MATLAB,3,domain_overlap,Both are used for analysis and visualization
+Julia,MATLAB,5,domain_overlap,Both target numerical and scientific computing
+Go,Rust,4,domain_overlap,Both are modern options for cloud or systems work
+Go,Bash,2,workflow_overlap,Both appear in DevOps and automation workflows
+Go,Elixir,2,domain_overlap,Both can be used for scalable backend services
+Rust,JavaScript,3,interop,Rust can target WebAssembly for web environments
+Rust,Python,3,interop,Rust is used for Python extensions and performance tools
+PHP,Ruby,4,domain_overlap,Both are common web backend languages
+PHP,SQL,3,workflow_overlap,PHP web apps commonly use SQL databases
+Ruby,Python,3,domain_overlap,Both are expressive scripting and web languages
+Perl,Bash,4,domain_overlap,Both are used for text processing and operations scripts
+Bash,PowerShell,4,domain_overlap,Both are shell languages for automation
+Erlang,Elixir,5,interop,Elixir runs on the BEAM VM and interoperates with Erlang
+Elixir,Ruby,2,syntax_influence,Elixir syntax feels familiar to many Ruby developers
+Lua,C,4,interop,Lua is often embedded inside C or C++ applications
+Lua,C++,3,interop,Lua is often embedded in game engines and native tools
+SQL,C#,3,workflow_overlap,C# enterprise apps commonly use SQL databases
+SQL,TypeScript,2,workflow_overlap,Full-stack TypeScript apps often talk to databases
